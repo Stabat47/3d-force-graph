@@ -62,7 +62,7 @@ git clone https://github.com/Stabat47/3d-force-graph.git
 - [DealPete's Country Force Directed Graph Data](https://github.com/DealPete/forceDirected) - country nodes & links dataset.
 - [Three.js](https://threejs.org/) – 3D rendering library.
 - [3D Force Graph](https://github.com/vasturiano/3d-force-graph) – 3D force-directed graph library.
-- [FlagCDN] – country flag icons.
+- [FlagCDN](https://flagcdn.com/) – country flag icons.
 - [freeCodeCamp](freecodecamp.org) - take home challenge
 
 ---
