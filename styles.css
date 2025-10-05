@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  background: #111;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+}
+
+#graph {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Tooltip styling */
+.tooltip {
+  position: absolute;
+  text-align: left;
+  padding: 6px 10px;
+  font-size: 14px;
+  background: rgba(0,0,0,0.8);
+  color: #fff;
+  border-radius: 6px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+/* Controls */
+#controls {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 10;
+}
+
+#controls select {
+  padding: 4px 8px;
+  font-size: 14px;
+}

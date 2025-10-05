@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>3D Force Graph of Countries</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Shape selector control -->
+  <div id="controls">
+    <label>Shape:
+      <select id="shape-select">
+        <option value="sphere">Sphere</option>
+        <option value="cube">Cube</option>
+        <option value="torus">Torus</option>
+      </select>
+    </label>
+  </div>
+
+  <!-- Graph container -->
+  <div id="graph"></div>
+
+  <script src="https://unpkg.com/three@0.152.0/build/three.min.js"></script>
+  <script src="https://unpkg.com/3d-force-graph"></script>
+  <script src="script.js"></script>
+</body>
+</html>
