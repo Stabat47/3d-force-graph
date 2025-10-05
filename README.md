@@ -27,7 +27,7 @@ A **3D interactive force-directed graph** visualizing countries and their connec
 ---
 ## Live Demo
 Experience the interactive 3D graph here:  
-[Live Demo](https://your-live-demo-link.com)
+[Live Demo](https://stabat47.github.io/3d-force-graph/)
 
 --- 
 ## Screenshot
